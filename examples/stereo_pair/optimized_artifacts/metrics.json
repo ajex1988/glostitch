@@ -1,0 +1,256 @@
+{
+  "best_alpha": 0.8500000000000001,
+  "best_score": -0.5104132411790094,
+  "best_metrics": {
+    "union_area": 392729.0,
+    "overlap_area": 342252.0,
+    "hole_ratio": 0.008260101010100995,
+    "overlap_ratio": 0.8714711671407,
+    "balance": 0.022089023219573803,
+    "seam_cost": 0.10749742388725281,
+    "proxy_support": 1.0,
+    "score": -0.5104132411790094
+  },
+  "diagnostics": {
+    "feature_method": "sift",
+    "raw_matches": 985,
+    "inlier_matches": 481,
+    "homography_reprojection_error": 1.1940433979034424,
+    "image1_scale": 1.0,
+    "image2_scale": 1.0,
+    "proxy_points": 848
+  },
+  "candidate_scores": [
+    {
+      "alpha": 0.0,
+      "score": -0.5025342783534813,
+      "union_area": 401463.0,
+      "overlap_area": 349179.0,
+      "hole_ratio": 0.010711909514304674,
+      "overlap_ratio": 0.8697663296493077,
+      "balance": 0.024017157247367752,
+      "seam_cost": 0.10903074592351913,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.05,
+      "score": -0.5037865538352304,
+      "union_area": 400932.0,
+      "overlap_area": 348760.0,
+      "hole_ratio": 0.010799168042160412,
+      "overlap_ratio": 0.8698731954545909,
+      "balance": 0.024173675336466034,
+      "seam_cost": 0.10759726166725159,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.1,
+      "score": -0.5033563752114922,
+      "union_area": 400223.0,
+      "overlap_area": 348361.0,
+      "hole_ratio": 0.011326357186616898,
+      "overlap_ratio": 0.8704172423873691,
+      "balance": 0.023097123353730296,
+      "seam_cost": 0.10759467631578445,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.15000000000000002,
+      "score": -0.5057946342314974,
+      "union_area": 399272.0,
+      "overlap_area": 347937.0,
+      "hole_ratio": 0.010478314745972717,
+      "overlap_ratio": 0.871428499869763,
+      "balance": 0.02218287282854796,
+      "seam_cost": 0.10762755572795868,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.2,
+      "score": -0.5060159521872252,
+      "union_area": 398805.0,
+      "overlap_area": 347540.0,
+      "hole_ratio": 0.010409429280397009,
+      "overlap_ratio": 0.8714534672333597,
+      "balance": 0.022133624202304383,
+      "seam_cost": 0.10757248103618622,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.25,
+      "score": -0.5061398723216488,
+      "union_area": 398335.0,
+      "overlap_area": 347116.0,
+      "hole_ratio": 0.010347826086956502,
+      "overlap_ratio": 0.8714172744047096,
+      "balance": 0.02214467721892377,
+      "seam_cost": 0.10755161195993423,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.30000000000000004,
+      "score": -0.5063063008627003,
+      "union_area": 397870.0,
+      "overlap_area": 346718.0,
+      "hole_ratio": 0.010273631840795994,
+      "overlap_ratio": 0.8714353934702289,
+      "balance": 0.022107723628320808,
+      "seam_cost": 0.10755465924739838,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.35000000000000003,
+      "score": -0.5064487888315409,
+      "union_area": 397400.0,
+      "overlap_area": 346305.0,
+      "hole_ratio": 0.01021170610211708,
+      "overlap_ratio": 0.8714267740312028,
+      "balance": 0.022131353799698036,
+      "seam_cost": 0.10752387344837189,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.4,
+      "score": -0.5065598765725358,
+      "union_area": 396914.0,
+      "overlap_area": 345891.0,
+      "hole_ratio": 0.010189526184538611,
+      "overlap_ratio": 0.8714507424782194,
+      "balance": 0.02214837471089455,
+      "seam_cost": 0.10746197402477264,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.45,
+      "score": -0.5067141625196767,
+      "union_area": 396458.0,
+      "overlap_area": 345487.0,
+      "hole_ratio": 0.010092384519350794,
+      "overlap_ratio": 0.8714340484994627,
+      "balance": 0.022083045366722325,
+      "seam_cost": 0.10751732438802719,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.5,
+      "score": -0.50938641450798,
+      "union_area": 395989.0,
+      "overlap_area": 345074.0,
+      "hole_ratio": 0.008788485607008734,
+      "overlap_ratio": 0.8714231960988815,
+      "balance": 0.022109200003030387,
+      "seam_cost": 0.1074388325214386,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.55,
+      "score": -0.5070708934176656,
+      "union_area": 395519.0,
+      "overlap_area": 344673.0,
+      "hole_ratio": 0.009964956195244068,
+      "overlap_ratio": 0.8714448610559796,
+      "balance": 0.022092491131905166,
+      "seam_cost": 0.10741700977087021,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.6000000000000001,
+      "score": -0.5096036785750708,
+      "union_area": 395050.0,
+      "overlap_area": 344266.0,
+      "hole_ratio": 0.00865746549560853,
+      "overlap_ratio": 0.8714491836476396,
+      "balance": 0.02211365649917732,
+      "seam_cost": 0.10749374330043793,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.65,
+      "score": -0.5072520012360755,
+      "union_area": 394584.0,
+      "overlap_area": 343857.0,
+      "hole_ratio": 0.009826850690087818,
+      "overlap_ratio": 0.8714418222735844,
+      "balance": 0.022086551912900675,
+      "seam_cost": 0.10751282423734665,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.7000000000000001,
+      "score": -0.507475710924469,
+      "union_area": 394120.0,
+      "overlap_area": 343443.0,
+      "hole_ratio": 0.009748743718592912,
+      "overlap_ratio": 0.8714173348218817,
+      "balance": 0.022051659393078252,
+      "seam_cost": 0.10744652152061462,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.75,
+      "score": -0.5076848865280219,
+      "union_area": 393650.0,
+      "overlap_area": 343056.0,
+      "hole_ratio": 0.009685534591194922,
+      "overlap_ratio": 0.8714746602311698,
+      "balance": 0.02210085100978026,
+      "seam_cost": 0.10737234354019165,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.8,
+      "score": -0.5077131588258663,
+      "union_area": 393186.0,
+      "overlap_area": 342644.0,
+      "hole_ratio": 0.009607052896725476,
+      "overlap_ratio": 0.8714552400136322,
+      "balance": 0.022076065780572043,
+      "seam_cost": 0.10750097036361694,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.8500000000000001,
+      "score": -0.5104132411790094,
+      "union_area": 392729.0,
+      "overlap_area": 342252.0,
+      "hole_ratio": 0.008260101010100995,
+      "overlap_ratio": 0.8714711671407,
+      "balance": 0.022089023219573803,
+      "seam_cost": 0.10749742388725281,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.9,
+      "score": -0.5073435213352797,
+      "union_area": 392214.0,
+      "overlap_area": 341417.0,
+      "hole_ratio": 0.009560606060606047,
+      "overlap_ratio": 0.8704865201140194,
+      "balance": 0.023046092184368736,
+      "seam_cost": 0.10718806833028793,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 0.9500000000000001,
+      "score": -0.5096669428723378,
+      "union_area": 391758.0,
+      "overlap_area": 340816.0,
+      "hole_ratio": 0.008207594936708862,
+      "overlap_ratio": 0.8699656420545336,
+      "balance": 0.024060772211416233,
+      "seam_cost": 0.10698113590478897,
+      "proxy_support": 1.0
+    },
+    {
+      "alpha": 1.0,
+      "score": -0.5045245160627836,
+      "union_area": 391315.0,
+      "overlap_area": 340358.0,
+      "hole_ratio": 0.010053403965200158,
+      "overlap_ratio": 0.8697801004305994,
+      "balance": 0.023835017824514776,
+      "seam_cost": 0.10842746496200562,
+      "proxy_support": 1.0
+    }
+  ]
+}

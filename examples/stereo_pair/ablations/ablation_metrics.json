@@ -1,0 +1,93 @@
+[
+  {
+    "variant": "no_seam",
+    "alpha": 0.8500000000000001,
+    "score": -0.6179106650662622,
+    "union_area": 392729.0,
+    "overlap_area": 342252.0,
+    "hole_ratio": 0.008260101010100995,
+    "overlap_ratio": 0.8714711671407,
+    "balance": 0.022089023219573803,
+    "seam_cost": 0.10749742388725281,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/no_seam.png"
+  },
+  {
+    "variant": "no_balance",
+    "alpha": 0.8500000000000001,
+    "score": -0.5181443993058603,
+    "union_area": 392729.0,
+    "overlap_area": 342252.0,
+    "hole_ratio": 0.008260101010100995,
+    "overlap_ratio": 0.8714711671407,
+    "balance": 0.022089023219573803,
+    "seam_cost": 0.10749742388725281,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/no_balance.png"
+  },
+  {
+    "variant": "full",
+    "alpha": 0.8500000000000001,
+    "score": -0.5104132411790094,
+    "union_area": 392729.0,
+    "overlap_area": 342252.0,
+    "hole_ratio": 0.008260101010100995,
+    "overlap_ratio": 0.8714711671407,
+    "balance": 0.022089023219573803,
+    "seam_cost": 0.10749742388725281,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/full.png"
+  },
+  {
+    "variant": "midpoint_fixed",
+    "alpha": 0.5,
+    "score": -0.50938641450798,
+    "union_area": 395989.0,
+    "overlap_area": 345074.0,
+    "hole_ratio": 0.008788485607008734,
+    "overlap_ratio": 0.8714231960988815,
+    "balance": 0.022109200003030387,
+    "seam_cost": 0.1074388325214386,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/midpoint_fixed.png"
+  },
+  {
+    "variant": "anchor_image2",
+    "alpha": 1.0,
+    "score": -0.5045245160627836,
+    "union_area": 391315.0,
+    "overlap_area": 340358.0,
+    "hole_ratio": 0.010053403965200158,
+    "overlap_ratio": 0.8697801004305994,
+    "balance": 0.023835017824514776,
+    "seam_cost": 0.10842746496200562,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/anchor_image2.png"
+  },
+  {
+    "variant": "anchor_image1",
+    "alpha": 0.0,
+    "score": -0.5025342783534813,
+    "union_area": 401463.0,
+    "overlap_area": 349179.0,
+    "hole_ratio": 0.010711909514304674,
+    "overlap_ratio": 0.8697663296493077,
+    "balance": 0.024017157247367752,
+    "seam_cost": 0.10903074592351913,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/anchor_image1.png"
+  },
+  {
+    "variant": "no_proxy",
+    "alpha": 0.8500000000000001,
+    "score": -0.26041324117900944,
+    "union_area": 392729.0,
+    "overlap_area": 342252.0,
+    "hole_ratio": 0.008260101010100995,
+    "overlap_ratio": 0.8714711671407,
+    "balance": 0.022089023219573803,
+    "seam_cost": 0.10749742388725281,
+    "proxy_support": 1.0,
+    "image_path": "examples/stereo_pair/ablations/no_proxy.png"
+  }
+]

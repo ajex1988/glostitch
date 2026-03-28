@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glo-stitch"
+version = "0.1.0"
+description = "A lightweight research prototype for anchor-free latent-view image stitching."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "OpenAI ChatGPT"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python>=4.8",
+  "scipy>=1.10",
+  "matplotlib>=3.8",
+  "scikit-image>=0.22"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+glo-stitch-demo = "glo_stitch.cli.demo:main"
+glo-stitch-ablate = "glo_stitch.cli.ablate:main"
+glo-stitch-visualize = "glo_stitch.cli.visualize_scene:main"
+glo-stitch-make-example = "glo_stitch.cli.make_example:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
